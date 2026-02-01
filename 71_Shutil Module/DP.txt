@@ -1,0 +1,8 @@
+import shutil
+
+shutil.copy("main.py", "DP.txt")  # copy file
+# shutil.copy2() # That copy all  detail of file along with metadata
+
+shutil.copytree("Dir", "d")  # copy folder
+shutil.move("Dir/text.txt", "d")
+# shutil.rmtree("d")  # delete folder
